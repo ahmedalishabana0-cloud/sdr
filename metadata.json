@@ -1,0 +1,6 @@
+{
+  "name": "SDR",
+  "description": "عارض ملفات التوتال استيشن SDR بواجهة أوتوكاد مع التحكم في الشبكة واستايل النقط والكتابة وحفظ DXF",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
